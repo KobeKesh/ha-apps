@@ -1,5 +1,5 @@
 name: Israel TV home helper
-version: "0.14.3"
+version: "0.14.3.1"
 slug: israel_tv_helper
 description: Plays Keshet 12 (Mako) in the Israel TV Stremio addon through your home connection
 url: https://github.com/israeltv2/israel-tv
@@ -13,3 +13,8 @@ ports:
 ports_description:
   7701/tcp: Helper link for Stremio (http://<Home Assistant IP>:7701/manifest.json)
 watchdog: http://[HOST]:[PORT:7701]/manifest.json
+options: {}
+schema:
+  tunnel_url: url?
+  tunnel_token: password?
+  home_lan_url: url?
